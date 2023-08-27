@@ -1,5 +1,9 @@
 const path = require("path")
-
+const postCSSPlugins = [
+    require('postcss-simple-vars'),
+    require('postcss-nested'),
+    require('autoprefixer')
+]
 module.exports = {
     entry: './app/assets/scripts/app.js',
     output:{
@@ -22,6 +26,14 @@ module.exports = {
                             url:false
                         },
                     },
+                    {
+                        loader: 'postcss-loader',
+                        options: {
+                            postcssOptions: {
+                                plugins: postCSSPlugins
+                            }
+                        }
+                    }
                 ]
             }
         ]
