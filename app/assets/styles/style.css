@@ -1,7 +1,3 @@
-$yellowColor: #fc3;
-
-.large-hero{
-    h1{
-        color: $yellowColor;
-    }
-}
+@import "./base/_global";
+@import "./base/_variables";
+@import "./modules/_large-hero";
