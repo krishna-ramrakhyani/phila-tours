@@ -15,10 +15,14 @@
     }
     
     &__title{
-        font-size: 4.8rem;
+        font-size: 1.8rem;
         margin: 0;
         color: $mainBlue;
         font-weight: 300;
+
+        @mixin atSmall{
+            font-size: 4.8rem;
+        }
     }
 
     &__subtitle{
@@ -37,3 +41,4 @@
         color: $white;
     }
 }
+/* @mixin someCode; */
