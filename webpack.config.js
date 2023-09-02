@@ -11,6 +11,13 @@ module.exports = {
         filename: "app.bundle.js",
         path: path.resolve(__dirname, 'app')
     },
+    devServer: {
+        static: {
+            directory: path.join(__dirname, "app")
+        },
+        hot: 'only',
+        port: 3000
+    },
     mode: "development",
     watch: true,
     module: {
