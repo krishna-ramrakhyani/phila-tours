@@ -1,0 +1,27 @@
+.page-section{
+    padding: 1.5rem 0;
+    @mixin atSmall{
+        padding: 4.5rem;
+    }
+
+    &__display-image{
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+        @mixin atSmall{
+            margin-top: 2rem;
+            margin-bottom: 3.575rem;
+        }
+    }
+    &__blue{
+        background-color: $mainBlue;
+    }
+    &__testimonials{
+        background-color: #E0E6EF;
+    }
+    &__no-padding-until-large{
+        padding: 0;
+        @mixin atLarge{
+            padding: 2.5rem 0;
+        }
+    }
+}
