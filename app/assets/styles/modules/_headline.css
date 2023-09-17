@@ -1,0 +1,40 @@
+.headline{
+    font-size: 1.875rem;
+    font-weight: 300;
+    color: $mainBlue;
+    @mixin atSmall{
+        font-size: 2.875rem;
+    }
+    &__center{
+        text-align: center;
+    }
+    &__orange{
+        color: $mainOrange;
+    }
+    &__b-margin-small{
+        margin-bottom: .5rem;
+    }
+    &__small{
+        font-size: 1.2rem;
+        @mixin atSmall{
+            font-size: 1.875rem;
+        }
+    }
+    &__no-t-margin{
+        margin-top: 0;
+    }
+    &__narrow{
+        max-width: 31rem;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    &__b-margin-large{
+        margin-bottom: 1.5rem;
+    }
+    &__t-margin{
+        margin-top: 1rem;
+        @mixin atSmall{
+            margin-top: 0;
+        }
+    }
+}
