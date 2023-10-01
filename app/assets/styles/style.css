@@ -5,9 +5,13 @@
 @import "bootstrap";
 @import "./modules/_buttons.css";
 @import "./modules/_headline.css";
+@import "./modules/_header.css";
 @import "./modules/_page-section.css";
 @import "./modules/_generic-typography.css";
 @import "./modules/_feature-item.css";
 @import "./modules/_section-title.css";
 @import "./modules/_testimonial.css";
 @import "./modules/_large-hero";
+@import "./modules/_primary-nav.css";
+@import "./modules/_footer.css";
+@import "./modules/_reveal-item.css";
