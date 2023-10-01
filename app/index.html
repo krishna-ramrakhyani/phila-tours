@@ -6,15 +6,38 @@
     <title>Document</title>
 </head>
 <body>
+    <div class="header">
+        <div class="container">
+            <div class="header__logo">
+                <img data-src="assets/images/icons/clear-view-escapes.svg" alt="clear viewescapes" class="header__logo-image lazyload">
+                <h1 class="header__logo-text">Clear View Escapes</h1>
+            </div>
+            <div class="header__menu-icon">
+                <div class="header__menu-icon__bar"></div>
+            </div>
+            <div class="header__menu-container">
+                <div class="header__btn-container">
+                    <a href="#" class="btn">Get in Touch</a>
+                </div>
+                <nav class="primary-nav primary-nav__pull-right smooth-scroll">
+                    <ul class="menu-list">
+                        <li><a href="#our-beginning" id="our-beginning-link">Our Beginning</a></li>
+                        <li><a href="#features" id="features-link">Features</a></li>
+                        <li><a href="#testimonials" id="testimonials-link">Testimonials</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </div>
     <div class="large-hero">
         <!-- bohat saare devices ka ho sakta hai width and size same hai par jaroori nhi hai ki unka dpi same ho toh iskeliye html5 naya tag laya picture taaki hum alag alag screen resolutions ke liye different different images use karne ke liye de sakein -->
         <picture>
-            <source srcset="assets/images/hero--large.jpg 1920w, assets/images/hero--large-hi-dpi 3840w" media="(min-width:1200px)">
-            <source srcset="assets/images/hero--medium.jpg 1380w, assets/images/hero--medium-hi-dpi 2760w" media="(min-width:992px)">
-            <source srcset="assets/images/hero--small.jpg 990w, assets/images/hero--small-hi-dpi.jpg 1980w" media="(min-width:768px)">
-            <img srcset="assets/images/hero--smaller.jpg 640w, assets/images/hero--smaller-hi-dpi.jpg 1280w" alt="">
+            <source data-srcset="assets/images/hero--large.jpg 1920w, assets/images/hero--large-hi-dpi 3840w" media="(min-width:1200px)">
+            <source data-srcset="assets/images/hero--medium.jpg 1380w, assets/images/hero--medium-hi-dpi 2760w" media="(min-width:992px)">
+            <source data-srcset="assets/images/hero--small.jpg 990w, assets/images/hero--small-hi-dpi.jpg 1980w" media="(min-width:768px)">
+            <img data-srcset="assets/images/hero--smaller.jpg 640w, assets/images/hero--smaller-hi-dpi.jpg 1280w" alt="" class="lazyload">
         </picture>
-        <!-- <img src="./assets/images/hero--large.jpg" alt="" class="large-hero__image"> -->
+        <!-- <img data-src="./assets/images/hero--large.jpg" alt="" class="large-hero__image"> -->
         <div class="large-hero__text-content">
             <h1 class="large-hero__title">Your Clarity.</h1>
             <h2 class="large-hero__subtitle">One trip away</h2>
@@ -22,23 +45,23 @@
             <a href="#" class="btn btn-large btn-orange background-color-black">Get Started Today</a>
         </div>
     </div>
-    <div id="our-beginning" class="page-section">
+    <div id="our-beginning" data-matching-link="#our-beginning-link" class="page-section">
         <div class="container">
             <h2 class="headline headline__center headline__b-margin-small headline__light headline__t-margin">The first trip was planned <strong>our own.</strong></h2>
             <h3 class="headline headline__center headline__light headline__b-margin-large headline__orange headline__small headline__narrow">Ever since we&rsquo;ve been working to make travel <strong>better for everyone</strong></h3>
             <div class="row justify-content-center">
                 <div class="col-sm-12 col-md-8">
                     <div class="page-section__display-image">
-                        <img size="(min-width: 970px) 976px 100vw" srcset="assets/images/first-trip-low-res.jpg 565w, assets/images/first-trip.jpg 976w, assets/images/first-trip-hi-dpi.jpg 1925w" alt="">
+                        <img size="(min-width: 970px) 976px 100vw" data-srcset="assets/images/first-trip-low-res.jpg 565w, assets/images/first-trip.jpg 976w, assets/images/first-trip-hi-dpi.jpg 1925w" alt="" class="lazyload">
                     </div>
                 </div>
             </div>
             <div class="row justify-content-center">
                 <div class="col-sm-12 col-md-12 col-lg-3">
                     <picture>
-                        <source srcset="assets/images/our-start.jpg 404w, assets/images/our-start-hi-dpi.jpg 808w" media="(min-width: 1000px)">
-                        <source srcset="assets/images/our-start-portrait.jpg 383w, assets/images/our-start-portrait-hi-dpi.jpg 764w" media="(min-width: 880px)">
-                        <img srcset="assets/images/our-start-landscape.jpg 800w, assets/images/our-start-landscape-hi-dpi.jpg 1600w">
+                        <source data-srcset="assets/images/our-start.jpg 404w, assets/images/our-start-hi-dpi.jpg 808w" media="(min-width: 1000px)">
+                        <source data-srcset="assets/images/our-start-portrait.jpg 383w, assets/images/our-start-portrait-hi-dpi.jpg 764w" media="(min-width: 880px)">
+                        <img data-srcset="assets/images/our-start-landscape.jpg 800w, assets/images/our-start-landscape-hi-dpi.jpg 1600w" class="lazyload">
                     </picture>
                 </div>
                 <div class="col-sm-12 col-md-12 col-lg-6">
@@ -52,20 +75,20 @@
             </div>
         </div>
     </div>
-    <div id="features" class="page-section page-section__blue">
+    <div id="features" data-matching-link="#features-link" class="page-section page-section__blue">
         <div class="container">
             <h2 class="section-title section-title__white">Our <strong>Features</strong></h2>
             <div class="row generic-typography justify-content-evenly">
                 <div class="col-sm-12 col-md-6 col-lg-4">
                     <div class="feature-item">
-                        <img src="./assets/images/icons/rain.svg" alt="" class="feature-item__icon">
+                        <img data-src="./assets/images/icons/rain.svg" alt="" class="feature-item__icon lazyload">
                         <h3 class="feature-item__title">We&rsquo;ll watch the weather</h3>
                         <p class="feature-item__description">Download our app and we&rsquo;ll send you a notice if it&rsquo;s about to rain in the next 20 minutes around your current location. A good rain can be refreshing but sometimes you just want to stay dry.</p>
                     </div>
                 </div>
                 <div class="col-sm-12 col-md-6 col-lg-4">
                     <div class="feature-item">
-                        <img src="./assets/images/icons/globe.svg" alt="" class="feature-item__icon">
+                        <img data-src="./assets/images/icons/globe.svg" alt="" class="lazyload feature-item__icon">
                         <h3 class="feature-item__title">Global Guides</h3>
                         <p class="feature-item__description">Download our app and we&rsquo;ll send you a notice if it&rsquo;s about to rain in the next 20 minutes around your current location. A good rain can be refreshing but sometimes you just want to stay dry.</p>
                     </div>
@@ -74,14 +97,14 @@
             <div class="row generic-typography justify-content-evenly">
                 <div class="col-sm-12 col-md-6 col-lg-4">
                     <div class="feature-item">
-                        <img src="./assets/images/icons/wifi.svg" alt="" class="feature-item__icon">
+                        <img data-src="./assets/images/icons/wifi.svg" alt="" class="lazyload feature-item__icon">
                         <h3 class="feature-item__title">Wifi Waypoints</h3>
                         <p class="feature-item__description">Download our app and we&rsquo;ll send you a notice if it&rsquo;s about to rain in the next 20 minutes around your current location. A good rain can be refreshing but sometimes you just want to stay dry.</p>
                     </div>
                 </div>
                 <div class="col-sm-12 col-md-6 col-lg-4">
                     <div class="feature-item">
-                        <img src="./assets/images/icons/globe.svg" alt="" class="feature-item__icon">
+                        <img data-src="./assets/images/icons/globe.svg" alt="" class="lazyload feature-item__icon">
                         <h3 class="feature-item__title">Survival Kit</h3>
                         <p class="feature-item__description">Download our app and we&rsquo;ll send you a notice if it&rsquo;s about to rain in the next 20 minutes around your current location. A good rain can be refreshing but sometimes you just want to stay dry.</p>
                     </div>
@@ -89,7 +112,7 @@
             </div>
         </div>
     </div>
-    <div id="testimonials" class="page-section page-section__testimonials page-section__no-padding-until-large">
+    <div id="testimonials" data-matching-link="#testimonials-link" class="page-section page-section__testimonials page-section__no-padding-until-large">
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
@@ -100,7 +123,7 @@
                 <div class="col-sm-12 col-md-12 col-lg-4">
                     <div class="testimonial">
                         <div class="testimonial__photo">
-                            <img src="assets/images/testimonial-jane.jpg" alt="">
+                            <img data-src="assets/images/testimonial-jane.jpg" alt="" class="lazyload">
                         </div>
                         <h3 class="testimonial__title">Jane Doe</h3>
                         <h3 class="testimonial__subtitle">9 Time Escaper</h3>
@@ -110,7 +133,7 @@
                 <div class="col-sm-12 col-md-12 col-lg-4">
                     <div class="testimonial">
                         <div class="testimonial__photo">
-                            <img src="assets/images/testimonial-john.jpg" alt="">
+                            <img data-src="assets/images/testimonial-john.jpg" alt="" class="lazyload">
                         </div>
                         <h3 class="testimonial__title">Jane Doe</h3>
                         <h3 class="testimonial__subtitle">9 Time Escaper</h3>
@@ -121,7 +144,7 @@
                 <div class="col-sm-12 col-md-12 col-lg-4">
                     <div class="testimonial">
                         <div class="testimonial__photo">
-                            <img src="assets/images/testimonial-cat.jpg" alt="">
+                            <img data-src="assets/images/testimonial-cat.jpg" alt="" class="lazyload">
                         </div>
                         <h3 class="testimonial__title">Jane Doe</h3>
                         <h3 class="testimonial__subtitle">9 Time Escaper</h3>
@@ -131,6 +154,10 @@
             </div>
         </div>
     </div>
+    
+    <footer class="footer">
+        <p><span class="footer__text">Copyright &copy; 2023 Phila Tours. All right reserved. </span><a href="#" class="btn btn-orange">Get In Touch</a></p>
+    </footer>
     <script src="app.bundle.js"></script>
 </body>
 </html>
